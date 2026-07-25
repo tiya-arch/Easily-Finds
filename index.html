@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Platforms Hub - Find All Free Tools & Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 EASILY FINDS</h1>
+        <p>Discover all the free tools and services you need</p>
+    </header>
+
+    <div class="search-container container">
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search platforms, tools, services..."
+                autocomplete="off"
+            >
+        </div>
+    </div>
+
+    <div class="filter-container">
+        <div class="category-filter" id="categoryFilter"></div>
+    </div>
+
+    <div class="container">
+        <div id="platformsContainer" class="platforms-grid"></div>
+        <div id="noResults" class="no-results hidden">No platforms found. Try a different search!</div>
+    </div>
+
+    <div class="stats-section">
+        <div class="container">
+            <h2 class="stats-title">Platform Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalPlatforms">0</div>
+                    <div class="stat-label">Total Platforms</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalCategories">0</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="favoriteCount">0</div>
+                    <div class="stat-label">My Favorites</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Free Platforms Hub. All platforms are genuinely free to use.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
